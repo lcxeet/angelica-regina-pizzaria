@@ -1,3 +1,4 @@
+
 // ==========================================
 // ANGÉLICA REGINA - CONFIGURAÇÕES
 // ==========================================
@@ -5,7 +6,7 @@
 const WHATSAPP_NUMBER = "554688162865";
 
 const DEFAULT_MESSAGE =
-  "Olá! Acessei o site da Angélica Regina – Pizzaria & Restaurante e gostaria de saber mais sobre o cardápio, os valores e o atendimento.";
+  "Olá! Acessei o site da Angélica Regina e gostaria de consultar o cardápio e fazer um pedido para delivery.";
 
 // ==========================================
 // WHATSAPP
